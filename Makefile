@@ -1,8 +1,8 @@
 install:
-	pip install -r requirements.txt
+	python3 -m pip install -r requirements.txt
 
 run :
-	python3 fly_in.py --no-render config.txt
+	python3 fly_in.py config.txt
 
 debug:
 	python3 -m pdb fly_in.py
