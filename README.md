@@ -1,5 +1,3 @@
-*This project has been created by Zakka01.*
-
 # Fly-in
 
 ## Description
